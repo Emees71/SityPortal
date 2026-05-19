@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обращение граждан</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+  <div class="logo">
+    <div class="logo-circle"></div>
+    <h2>Городской Портал</h2>
+  </div>
+
+  <nav>
+    <a href="index.html">Главная</a>
+  </nav>
+
+</header>
+
+<section class="contact-section">
+
+  <div class="contact-card">
+
+    <h2>Подать обращение</h2>
+
+   <form id="appealForm">
+
+  <input
+    type="text"
+    id="name"
+    placeholder="Ваше имя"
+    required
+  >
+
+  <input
+    type="email"
+    id="email"
+    placeholder="Email"
+    required
+  >
+
+  <textarea
+    id="message"
+    placeholder="Текст обращения"
+    required
+  ></textarea>
+
+  <button type="submit">
+    Отправить обращение
+  </button>
+
+</form>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
